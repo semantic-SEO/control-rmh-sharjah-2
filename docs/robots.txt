@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://semantic-seo.github.io/control-rmh-sharjah-2/sitemap.xml
